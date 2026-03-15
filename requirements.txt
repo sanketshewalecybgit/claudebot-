@@ -1,0 +1,13 @@
+# =============================================================================
+# requirements.txt — Institutional XAUUSD MT5 Scalper (Phase 30)
+# =============================================================================
+# Install with: pip install -r requirements.txt
+
+MetaTrader5>=5.0.45
+pandas>=2.0.0
+numpy>=1.24.0
+xgboost>=2.0.0
+scikit-learn>=1.3.0
+textblob>=0.17.1
+requests>=2.31.0
+rich>=13.7.0
